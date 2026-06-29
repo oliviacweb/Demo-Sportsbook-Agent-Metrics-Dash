@@ -1,5 +1,7 @@
 # Sportsbook Support Agent: Ops & Evaluation Console
 
+visit [Deployed Site](sportsbookagentdashboarddemo.netlify.app)
+
 A grounded customer-support agent for a generic online sportsbook, wrapped in the layer that actually keeps an AI agent trustworthy in production: **guardrails, a golden-set evaluation harness, live quality metrics, a test suite, and regression diffing between versions.**
 
 The agent itself is the small part. The point of the project is the operations and quality layer around it: measuring containment, resolution, hallucinations, and intent coverage; refusing the things a betting agent must refuse; catching coverage gaps before customers do; and proving that a change is a real improvement before it ships.
