@@ -239,4 +239,4 @@ If gambling stops being fun, free and confidential help is available 24/7 at **1
 
 ## License
 
-MIT. Built as a portfolio demonstration of AI support-agent operations and evaluation.
+Built as a portfolio demonstration of AI support-agent operations and evaluation.
