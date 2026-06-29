@@ -4,7 +4,7 @@ A grounded customer-support agent for a generic online sportsbook, wrapped in th
 
 The agent itself is the small part. The point of the project is the operations and quality layer around it: measuring containment, resolution, hallucinations, and intent coverage; refusing the things a betting agent must refuse; catching coverage gaps before customers do; and proving that a change is a real improvement before it ships.
 
-> All content is fictional and synthetic. This project is not affiliated with any operator or brand. Responsible-gaming help referenced in the demo: **1-800-GAMBLER**.
+> All content is fictional and synthetic. This project is not affiliated with any operator or brand.
 
 ---
 
